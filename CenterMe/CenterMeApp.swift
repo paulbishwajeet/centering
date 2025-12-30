@@ -1,14 +1,9 @@
-//
-//  CenterMeApp.swift
-//  CenterMe
-//
-//  Created by Bishwajeet Paul on 12/30/25.
-//
-
 import SwiftUI
 
 @main
-struct CenterMeApp: App {
+struct MeditationApp: App {
+    // We can also initialize things here if needed, but AudioManager handles session setup.
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
